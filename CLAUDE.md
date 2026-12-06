@@ -125,3 +125,5 @@ After pushing a PR branch:
 Cloud sessions (claude.ai/code) do not install repository-declared plugins: environment setup script in the ai-dev-tools README → "Use from another repository". Commands are then un-prefixed (`/pr-review`). Details: [`docs/claude-code.md`](docs/claude-code.md).
 
 Procedures in `.claude/skills/`: `new-adr`, `add-sync-module`.
+
+@AGENTS.md
